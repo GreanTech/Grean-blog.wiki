@@ -123,7 +123,7 @@ Note that for this example we didn't want to introduce more services than was ne
 
 The `ReceiveVerificationSMS.js` should work like this:
 
-```
+```javascript
 var request = require('request');
 var htmlparser = require('htmlparser2');
 
